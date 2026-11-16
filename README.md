@@ -21,6 +21,7 @@ Update homepage cards and author essay lists when adding essays. Keep the root-r
 
 - **Dark mode:** every page has a Night mode / Day mode button in the header. It follows the visitor's system setting until they click it, then remembers their choice. Colors live in the CSS variables at the top of `assets/styles.css` (light values in `:root`, dark values in the two dark blocks near the end of the file); change both dark blocks together.
 - **Previous / next review:** each essay page ends with links to the neighboring essays (the four essays loop). When you rename an essay or change its author, update that essay's title in the `essay-nav` block on the other three essay pages as well as the homepage and critic page.
+- **Reading progress bar:** essay pages show a thin bar at the top of the screen that fills as the reader scrolls from the start of the essay to the end of the Works Cited. It is added by `assets/main.js` to any page that contains an `.essay` element, so new essays get it automatically.
 - **404 page:** `404.html` in the repository root is shown automatically by Netlify for any address that does not exist. To check it after deploying, open a made-up address such as `/not-a-real-page`.
 
 ## Deploy on Netlify

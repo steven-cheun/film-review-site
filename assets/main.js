@@ -49,3 +49,28 @@ if (themeButton) {
   systemDark.addEventListener('change', renderTheme);
   renderTheme();
 }
+
+const essayForProgress = document.querySelector('.essay');
+if (essayForProgress) {
+  const track = document.createElement('div');
+  track.className = 'read-progress';
+  track.setAttribute('aria-hidden', 'true');
+  const bar = document.createElement('div');
+  bar.className = 'read-progress-bar';
+  track.appendChild(bar);
+  document.body.prepend(track);
+  let scheduled = false;
+  function updateProgress() {
+    scheduled = false;
+    const rect = essayForProgress.getBoundingClientRect();
+    const scrollable = rect.height - window.innerHeight;
+    const done = scrollable > 0 ? -rect.top / scrollable : (rect.top < 0 ? 1 : 0);
+    bar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, done)) + ')';
+  }
+  function requestUpdate() {
+    if (!scheduled) { scheduled = true; window.requestAnimationFrame(updateProgress); }
+  }
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', requestUpdate);
+  updateProgress();
+}

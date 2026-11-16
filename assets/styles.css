@@ -29,5 +29,9 @@
 .not-found-links{display:flex;gap:24px;font-size:14px;margin-top:30px}
 .not-found-links a{border-bottom:1px solid var(--ink);padding-bottom:4px}
 
+/* ---------- Reading progress bar (essay pages) ---------- */
+.read-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:20;pointer-events:none}
+.read-progress-bar{height:100%;background:var(--red);transform-origin:left;transform:scaleX(0)}
+
 /* ---------- Print: always print in light colors ---------- */
-@media print{:root:root:root{--paper:#fff;--ink:#222;--muted:#555;--red:#8c302d;--line:#ccc;--img-filter:none}.theme-toggle,.essay-nav{display:none}}
+@media print{:root:root:root{--paper:#fff;--ink:#222;--muted:#555;--red:#8c302d;--line:#ccc;--img-filter:none}.theme-toggle,.essay-nav,.read-progress{display:none}}
