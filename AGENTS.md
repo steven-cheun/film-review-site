@@ -1,0 +1,15 @@
+# Project guide
+
+The Screening Room is a plain static HTML website deployed on Netlify with no build command or runtime dependencies. The publish directory is the repository root.
+
+## Architecture
+
+`index.html` is the landing page. `reviewers/` contains four standalone author profiles. `essays/` contains one standalone essay per reviewer. `about.html` introduces the journal. All pages share `assets/styles.css` and `assets/main.js`; navigation and footers are repeated as HTML to keep content and links available without JavaScript. SVG illustrations are local placeholder artwork.
+
+## Conventions
+
+Use semantic HTML, descriptive page titles and metadata, one h1 per page, root-relative links, descriptive alt text, and visible keyboard focus. Keep the cream, ink, and burgundy palette defined in CSS variables. Maintain two-times line height and standard Georgia type in essay body text. Keep mobile menu aria-expanded synchronized with visibility; preserve reduced-motion and print styles. Update repeated navigation consistently across pages.
+
+All review titles, analysis, bios, and citations must remain Lorem Ipsum placeholders until supplied by the authors. Names and illustrated portraits are editable examples. Do not invent film criticism or citations. New essay pages must also be linked from the homepage and the appropriate critic page. This site does not need a database, server, framework, or package installation.
+
+Google Fonts are an optional enhancement, with CSS fallbacks. The local illustrations intentionally avoid dependence on remote image hosts. Open Graph site name and descriptions are defined in each HTML head; do not add an Open Graph image.
