@@ -13,3 +13,7 @@ Use semantic HTML, descriptive page titles and metadata, one h1 per page, root-r
 All review titles, analysis, bios, and citations must remain Lorem Ipsum placeholders until supplied by the authors. Names and illustrated portraits are editable examples. Do not invent film criticism or citations. New essay pages must also be linked from the homepage and the appropriate critic page. This site does not need a database, server, framework, or package installation.
 
 Google Fonts are an optional enhancement, with CSS fallbacks. The local illustrations intentionally avoid dependence on remote image hosts. Open Graph site name and descriptions are defined in each HTML head; do not add an Open Graph image.
+
+## Theme, navigation, and 404
+
+Colors come from CSS variables; the dark palette is defined twice (a `prefers-color-scheme` block and a `data-theme="dark"` block) and both must stay in sync. Any new color must use a variable, never a hard-coded hex value, and must keep at least 4.5:1 contrast in both themes. The theme button is repeated in each page header and is revealed by `assets/main.js`; an inline script in each `<head>` applies a saved choice before first paint. Keep print styles in light colors. Minimum text size is 12px on desktop and 11px on phones. Each essay page has a previous/next block that must be updated whenever an essay title or author changes. `404.html` uses root-relative links so it works at any address, and carries `noindex`.

@@ -17,6 +17,12 @@ From the repository root, run `python3 -m http.server 8000` and open `http://loc
 
 Update homepage cards and author essay lists when adding essays. Keep the root-relative paths when publishing at a domain root. Display fonts use Google Fonts; local serif and sans-serif fallbacks remain available offline. No film analysis has been generated.
 
+## Dark mode, essay navigation, and the 404 page
+
+- **Dark mode:** every page has a Night mode / Day mode button in the header. It follows the visitor's system setting until they click it, then remembers their choice. Colors live in the CSS variables at the top of `assets/styles.css` (light values in `:root`, dark values in the two dark blocks near the end of the file); change both dark blocks together.
+- **Previous / next review:** each essay page ends with links to the neighboring essays (the four essays loop). When you rename an essay or change its author, update that essay's title in the `essay-nav` block on the other three essay pages as well as the homepage and critic page.
+- **404 page:** `404.html` in the repository root is shown automatically by Netlify for any address that does not exist. To check it after deploying, open a made-up address such as `/not-a-real-page`.
+
 ## Deploy on Netlify
 
 Push the folder to a GitHub repository and import it in Netlify. Leave the build command empty and publish the repository root (`.`), as configured in `netlify.toml`. There are no environment variables or packages to install.
