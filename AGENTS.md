@@ -8,7 +8,7 @@ The Screening Room is a plain static HTML website deployed on Netlify with no bu
 
 ## Conventions
 
-Use semantic HTML, descriptive page titles and metadata, one h1 per page, root-relative links, descriptive alt text, and visible keyboard focus. Keep the cream, ink, and burgundy palette defined in CSS variables. Maintain two-times line height and standard Georgia type in essay body text. Keep mobile menu aria-expanded synchronized with visibility; preserve reduced-motion and print styles. Update repeated navigation consistently across pages.
+Use semantic HTML, descriptive page titles and metadata, one h1 per page, root-relative links, descriptive alt text, and visible keyboard focus. Keep the cream, ink, and burgundy palette defined in CSS variables. Maintain two-times line height and standard Georgia type in essay body text. Keep mobile menu aria-expanded synchronized with visibility; preserve reduced-motion and print styles. Update repeated navigation consistently across pages. HTML files are indented, one element per line (formatted with `prettier --print-width 100`); keep that layout when editing, and paste essay text inside the essay body's `<p>` tags, never above `<html>`.
 
 All review titles, analysis, bios, and citations must remain Lorem Ipsum placeholders until supplied by the authors. Names and illustrated portraits are editable examples. Do not invent film criticism or citations. New essay pages must also be linked from the homepage and the appropriate critic page. This site does not need a database, server, framework, or package installation.
 
