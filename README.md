@@ -1,29 +1,39 @@
 # The Screening Room
 
-A responsive, static university film journal with a magazine homepage, four critic profiles, four essay templates, and an about page. Built with semantic HTML, shared CSS, vanilla JavaScript, and local SVG artwork. No dependencies, backend, or build step are required.
+A KIN 320 sports film journal by four critics. Live at https://film-review-kin320.netlify.app/
+
+A responsive static site: semantic HTML, shared CSS, vanilla JavaScript and local SVG artwork. No dependencies, backend or build step.
+
+## For group members
+
+- Edit only your own essay page in `essays/` and your own profile in `reviewers/`.
+- Paste your writing inside the existing template sections. Don't paste it above the page code.
+- All citations use **APA 7th edition**. Put in-text citations like (Messner, 1988) in the body, and a full **References** list at the bottom with hanging indents.
+- Work on a branch and open a pull request. Steven merges it to publish.
+- Netlify's free plan only deploys commits from the site owner, so pushes made directly to `main` by anyone else won't go live.
 
 ## Run locally
 
-From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000`. Using a local server ensures root-relative links work correctly.
+From the repository root, run `python3 -m http.server 8000` and open `http://localhost:8000`.
 
-## Edit the journal
+## Site files
 
-- `index.html`: homepage, critic directory, and latest reviews.
-- `reviewers/`: four profile pages. Replace names, initials, portrait placeholders, and Lorem Ipsum bios with your group members' information.
-- `essays/`: four essay templates. Duplicate one to add a review and update its author, title, metadata, and links. Replace all Lorem Ipsum, including the Works Cited placeholders, with your own writing and standardized citations. Citation paragraphs use hanging indents.
-- `assets/styles.css`: shared palette, typography, responsive layouts, and print styles. Essay body text uses Georgia at double spacing.
-- `assets/main.js`: accessible mobile navigation and copyright year.
-- `assets/*.svg`: local, original illustration placeholders. Replace film artwork with appropriately credited images and update alt text.
+- `index.html`: homepage, critic directory and latest reviews.
+- `reviewers/`: four profile pages. Replace the placeholder names, initials and bios.
+- `essays/`: four essay pages. Replace all placeholder text, including the References.
+- `assets/styles.css`: palette, typography, layouts and print styles. Essay text is Georgia, double spaced.
+- `assets/main.js`: mobile navigation, dark mode, reading progress bar and copyright year.
+- `assets/*.svg`: placeholder art. Replace it with credited film images and update the alt text.
 
-Update homepage cards and author essay lists when adding essays. Keep the root-relative paths when publishing at a domain root. Display fonts use Google Fonts; local serif and sans-serif fallbacks remain available offline. No film analysis has been generated.
+When you change an essay's title or author, update it in four places: the essay page, the homepage card, the critic's profile, and the previous/next links on the other essay pages.
 
-## Dark mode, essay navigation, and the 404 page
+## Features
 
-- **Dark mode:** every page has a Night mode / Day mode button in the header. It follows the visitor's system setting until they click it, then remembers their choice. Colors live in the CSS variables at the top of `assets/styles.css` (light values in `:root`, dark values in the two dark blocks near the end of the file); change both dark blocks together.
-- **Previous / next review:** each essay page ends with links to the neighboring essays (the four essays loop). When you rename an essay or change its author, update that essay's title in the `essay-nav` block on the other three essay pages as well as the homepage and critic page.
-- **Reading progress bar:** essay pages show a thin bar at the top of the screen that fills as the reader scrolls from the start of the essay to the end of the Works Cited. It is added by `assets/main.js` to any page that contains an `.essay` element, so new essays get it automatically.
-- **404 page:** `404.html` in the repository root is shown automatically by Netlify for any address that does not exist. To check it after deploying, open a made-up address such as `/not-a-real-page`.
+- **Dark mode:** follows the system setting until the visitor toggles it. Dark colors are defined twice in `styles.css`, so change both.
+- **Previous/next links:** the four essays link to each other in a loop.
+- **Reading progress bar:** added automatically to any page with an `.essay` element.
+- **404 page:** `404.html` is served by Netlify for unknown addresses.
 
-## Deploy on Netlify
+## Deploy
 
-Push the folder to a GitHub repository and import it in Netlify. Leave the build command empty and publish the repository root (`.`), as configured in `netlify.toml`. There are no environment variables or packages to install.
+Netlify deploys `main` automatically. There's no build command, and it publishes the repository root, as set in `netlify.toml`.
