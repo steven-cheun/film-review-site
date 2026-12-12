@@ -6,3 +6,44 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Old addresses from before the pages were named after their authors
+[[redirects]]
+  from = "/essays/essay-1.html"
+  to = "/essays/jose-perez.html"
+  status = 301
+
+[[redirects]]
+  from = "/essays/essay-2.html"
+  to = "/essays/steven-cheun.html"
+  status = 301
+
+[[redirects]]
+  from = "/essays/essay-3.html"
+  to = "/essays/jaydin-briggs.html"
+  status = 301
+
+[[redirects]]
+  from = "/essays/essay-4.html"
+  to = "/essays/estefani-vasquez.html"
+  status = 301
+
+[[redirects]]
+  from = "/reviewers/alex-morgan.html"
+  to = "/reviewers/jose-perez.html"
+  status = 301
+
+[[redirects]]
+  from = "/reviewers/jamie-chen.html"
+  to = "/reviewers/steven-cheun.html"
+  status = 301
+
+[[redirects]]
+  from = "/reviewers/sam-rivera.html"
+  to = "/reviewers/jaydin-briggs.html"
+  status = 301
+
+[[redirects]]
+  from = "/reviewers/taylor-brooks.html"
+  to = "/reviewers/estefani-vasquez.html"
+  status = 301

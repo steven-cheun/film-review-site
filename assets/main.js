@@ -74,3 +74,52 @@ if (essayForProgress) {
   window.addEventListener('resize', requestUpdate);
   updateProgress();
 }
+
+const quoteBand = document.querySelector('.quote-band');
+if (quoteBand) {
+  const quotes = quoteBand.querySelectorAll('.pull-quote');
+  const dots = quoteBand.querySelector('.quote-dots');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0;
+  let timer = null;
+  function showQuote(index) {
+    current = (index + quotes.length) % quotes.length;
+    quotes.forEach((quote, i) => quote.classList.toggle('is-active', i === current));
+    dots.querySelectorAll('button').forEach((dot, i) => dot.setAttribute('aria-current', String(i === current)));
+  }
+  quotes.forEach((quote, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', 'Show quote ' + (i + 1) + ' of ' + quotes.length);
+    dot.addEventListener('click', () => { stopRotation(); showQuote(i); });
+    dots.appendChild(dot);
+  });
+  function startRotation() {
+    if (!timer && !reduceMotion.matches) timer = window.setInterval(() => showQuote(current + 1), 8000);
+  }
+  function stopRotation() {
+    window.clearInterval(timer);
+    timer = null;
+  }
+  quoteBand.addEventListener('mouseenter', stopRotation);
+  quoteBand.addEventListener('mouseleave', startRotation);
+  quoteBand.addEventListener('focusin', stopRotation);
+  dots.hidden = false;
+  showQuote(0);
+  startRotation();
+}
+
+const reel = document.querySelector('.hero-screen');
+if (reel) {
+  const frames = reel.querySelectorAll('.reel-frame');
+  const nowShowing = document.querySelector('.now-showing');
+  let frame = 0;
+  if (frames.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.setInterval(() => {
+      frames[frame].classList.remove('is-active');
+      frame = (frame + 1) % frames.length;
+      frames[frame].classList.add('is-active');
+      if (nowShowing) nowShowing.textContent = 'NOW SHOWING · ' + frames[frame].dataset.film;
+    }, 5000);
+  }
+}

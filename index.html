@@ -23,17 +23,14 @@
         if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
       } catch (e) {}
     </script>
-    <link rel="stylesheet" href="/assets/styles.css" />
-    <script src="/assets/main.js" defer></script>
+    <link rel="stylesheet" href="/assets/styles.css?v=9" />
+    <script src="/assets/main.js?v=3" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header wrap">
       <a href="/" class="brand" aria-label="The Screening Room home"
-        ><span class="brand-icon" aria-hidden="true">▤</span> THE SCREENING ROOM<span
-          class="brand-dot"
-          >.</span
-        ></a
+        ><span class="brand-icon" aria-hidden="true">▤</span> THE SCREENING ROOM</a
       ><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">
         Menu <span aria-hidden="true">☰</span>
       </button>
@@ -49,39 +46,111 @@
     <main id="main" class="wrap">
       <div class="edition">
         <span>AN INDEPENDENT STUDENT FILM JOURNAL</span
-        ><span>VOLUME 01 <span class="small-star">✳</span> THE FIRST EDITION</span>
+        ><span
+          >VOLUME 01 <span class="small-star star" aria-hidden="true"></span> THE FIRST EDITION</span
+        >
       </div>
       <section class="hero">
         <div class="hero-copy">
           <p class="eyebrow"><span class="red-line"></span> FOR THE LOVE OF CINEMA</p>
-          <h1>Beyond<br />the <em>screen.</em></h1>
+          <h1>Beyond<br />the <em>screen</em></h1>
           <p class="hero-description">
             Four voices. A shared love of film.<br />A closer look at the stories that stay with us.
           </p>
           <a class="button" href="#latest">Explore the reviews <span aria-hidden="true">↗</span></a>
           <div class="hero-note">
-            <span class="note-icon" aria-hidden="true">✳</span
+            <span class="note-icon star" aria-hidden="true"></span
             ><span>A university project.<br />An ongoing conversation.</span>
           </div>
         </div>
         <figure class="hero-art">
-          <img
-            src="/assets/cinema.svg"
-            width="1000"
-            height="900"
-            alt="Illustrated empty cinema with burgundy seats, a glowing screen, and a lone viewer"
-          />
+          <svg
+            class="hero-screen"
+            viewBox="0 0 1000 900"
+            preserveAspectRatio="xMidYMid slice"
+            role="img"
+            aria-label="An empty screening room seen from the back row, its screen showing stills from the four essays' films"
+          >
+            <image href="/assets/theater.jpg?v=3" width="1000" height="900" />
+            <svg
+              class="reel-frame is-active"
+              data-film="WHIP IT"
+              x="234"
+              y="263.5"
+              width="546"
+              height="311"
+              viewBox="0 0 673 448"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <image href="/assets/whip-it-estefani.jpg" width="673" height="448" />
+            </svg>
+            <svg
+              class="reel-frame"
+              data-film="BREATH"
+              x="234"
+              y="263.5"
+              width="546"
+              height="311"
+              viewBox="0 0 900 584"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <image href="/assets/breath-card.jpg?v=2" width="900" height="584" />
+            </svg>
+            <svg
+              class="reel-frame"
+              data-film="THE WRESTLER"
+              x="234"
+              y="263.5"
+              width="546"
+              height="311"
+              viewBox="0 0 900 554"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <image href="/assets/wrestler-still.jpg" width="900" height="554" />
+            </svg>
+            <svg
+              class="reel-frame"
+              data-film="WHIP IT"
+              x="234"
+              y="263.5"
+              width="546"
+              height="311"
+              viewBox="0 0 673 447"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <image href="/assets/whip-it-jose-wide.jpg" width="673" height="447" />
+            </svg>
+            <rect class="reel-glow" x="234" y="263.5" width="546" height="311" />
+          </svg>
           <figcaption>
-            <span>THE LIGHTS GO DOWN. THE CONVERSATION BEGINS.</span><span>01 / 04</span>
+            <span>THE LIGHTS GO DOWN. THE CONVERSATION BEGINS.</span
+            ><span class="now-showing">NOW SHOWING · WHIP IT</span>
           </figcaption>
-          <span class="art-label">A DIFFERENT<br />POINT OF VIEW.</span>
-        </figure>
+                  </figure>
       </section>
+      <div class="marquee" aria-label="Films in this edition">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Now showing</span><span class="star"></span><span><em>Whip It</em> (2009)</span
+            ><span class="star"></span><span><em>Breath</em> (2017)</span><span class="star"></span
+            ><span><em>The Wrestler</em> (2008)</span><span class="star"></span
+            ><span>Four critics</span><span class="star"></span><span>Three films</span
+            ><span class="star"></span><span>One conversation</span><span class="star"></span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Now showing</span><span class="star"></span><span><em>Whip It</em> (2009)</span
+            ><span class="star"></span><span><em>Breath</em> (2017)</span><span class="star"></span
+            ><span><em>The Wrestler</em> (2008)</span><span class="star"></span
+            ><span>Four critics</span><span class="star"></span><span>Three films</span
+            ><span class="star"></span><span>One conversation</span><span class="star"></span>
+          </div>
+        </div>
+      </div>
       <section class="latest" id="latest">
         <div class="section-heading">
           <div>
             <p class="eyebrow">NOTES FROM THE DARK</p>
-            <h2>Latest reviews<span>.</span></h2>
+            <h2>Latest reviews</h2>
           </div>
           <span class="section-aside"
             >Fresh perspectives, frame by frame <span aria-hidden="true">↙</span></span
@@ -91,92 +160,19 @@
           <article class="review-card">
             <a
               class="image-link"
-              href="/essays/essay-1.html"
-              aria-label="Read Whip It, by Jose Perez"
-              ><img
-                src="/assets/still-1.svg"
-                width="720"
-                height="460"
-                alt="Abstract cinematic artwork placeholder 1"
-                loading="lazy"
-              /><span class="image-arrow" aria-hidden="true">↗</span></a
-            >
-            <div class="card-meta"><span>Film essay</span><span>01</span></div>
-            <h3>
-              <a href="/essays/essay-1.html"><em>Whip It</em></a>
-            </h3>
-            <p>
-              <em>Whip It</em> is a great film by Drew Barrymore which tells the story of
-              self-discovery, gaining confidence, and having the courage to be different.
-            </p>
-            <a class="byline" href="/reviewers/alex-morgan.html"
-              >By Jose Perez<span aria-hidden="true">↗</span></a
-            >
-          </article>
-          <article class="review-card">
-            <a
-              class="image-link"
-              href="/essays/essay-2.html"
-              aria-label="Read Breath (2017): Held Under, by Steven Cheun"
-              ><img
-                src="/assets/still-2.svg"
-                width="720"
-                height="460"
-                alt="Abstract cinematic artwork placeholder 2"
-                loading="lazy"
-              /><span class="image-arrow" aria-hidden="true">↗</span></a
-            >
-            <div class="card-meta"><span>Film essay</span><span>02</span></div>
-            <h3><a href="/essays/essay-2.html"><em>Breath</em> (2017): Held Under</a></h3>
-            <p>
-              Some of the most striking moments in <em>Breath</em> (Baker, 2017) happen beneath the
-              surface. The light bends, sound goes quiet, and the world above stops mattering.
-            </p>
-            <a class="byline" href="/reviewers/jamie-chen.html"
-              >By Steven Cheun <span aria-hidden="true">↗</span></a
-            >
-          </article>
-          <article class="review-card">
-            <a
-              class="image-link"
-              href="/essays/essay-3.html"
-              aria-label="Read The Wrestler (2008), by Jaydin Briggs"
-              ><img
-                src="/assets/still-3.svg"
-                width="720"
-                height="460"
-                alt="Abstract cinematic artwork placeholder 3"
-                loading="lazy"
-              /><span class="image-arrow" aria-hidden="true">↗</span></a
-            >
-            <div class="card-meta"><span>Film essay</span><span>03</span></div>
-            <h3>
-              <a href="/essays/essay-3.html"><em>The Wrestler</em> (2008)</a>
-            </h3>
-            <p>
-              <em>The Wrestler</em> (2008), directed by Darren Aronofsky, shows a completely
-              different side of professional wrestling compared to other athletic films.
-            </p>
-            <a class="byline" href="/reviewers/sam-rivera.html"
-              >By Jaydin Briggs <span aria-hidden="true">↗</span></a
-            >
-          </article>
-          <article class="review-card">
-            <a
-              class="image-link"
-              href="/essays/essay-4.html"
+              href="/essays/estefani-vasquez.html"
               aria-label="Read Whip It (2009): Challenging Traditional Expectations of Femininity Through Sport, by Estefani Vasquez"
               ><img
-                src="/assets/still-4.svg"
-                width="720"
-                height="460"
-                alt="Abstract cinematic artwork placeholder 4"
+                src="/assets/whip-it-estefani.jpg"
+                width="673"
+                height="448"
+                alt="Bliss, in her green Hurl Scouts uniform, faces a rival skater beside the track during a bout"
                 loading="lazy"
               /><span class="image-arrow" aria-hidden="true">↗</span></a
             >
-            <div class="card-meta"><span>Film essay</span><span>04</span></div>
+            <div class="card-meta"><span>Gender &amp; sport</span><span>01</span></div>
             <h3>
-              <a href="/essays/essay-4.html"
+              <a href="/essays/estefani-vasquez.html"
                 ><em>Whip It</em> (2009): Challenging Traditional Expectations of Femininity Through
                 Sport</a
               >
@@ -186,69 +182,172 @@
               challenge traditional gender roles through sports, independence, and the relationships
               they build with one another.
             </p>
-            <a class="byline" href="/reviewers/taylor-brooks.html"
+            <a class="byline" href="/reviewers/estefani-vasquez.html"
               >By Estefani Vasquez <span aria-hidden="true">↗</span></a
             >
           </article>
+          <article class="review-card">
+            <a
+              class="image-link"
+              href="/essays/steven-cheun.html"
+              aria-label="Read Breath (2017): Held Under, by Steven Cheun"
+              ><img
+                src="/assets/breath-card.jpg?v=2"
+                width="900"
+                height="584"
+                alt="Pikelet and Loonie face each other underwater, holding their breath to see who surfaces first"
+                loading="lazy"
+              /><span class="image-arrow" aria-hidden="true">↗</span></a
+            >
+            <div class="card-meta"><span>Immersion &amp; risk</span><span>02</span></div>
+            <h3><a href="/essays/steven-cheun.html"><em>Breath</em> (2017): Held Under</a></h3>
+            <p>
+              Some of the most striking moments in <em>Breath</em> (Baker, 2017) happen beneath the
+              surface. The light bends, sound goes quiet, and the world above stops mattering.
+            </p>
+            <a class="byline" href="/reviewers/steven-cheun.html"
+              >By Steven Cheun <span aria-hidden="true">↗</span></a
+            >
+          </article>
+          <article class="review-card">
+            <a
+              class="image-link"
+              href="/essays/jaydin-briggs.html"
+              aria-label="Read The Wrestler (2008), by Jaydin Briggs"
+              ><img
+                src="/assets/wrestler-still.jpg"
+                width="900"
+                height="554"
+                alt="Randy walks alone in a hooded jacket along an empty stretch at dusk, far from the ring"
+                loading="lazy"
+              /><span class="image-arrow" aria-hidden="true">↗</span></a
+            >
+            <div class="card-meta"><span>Identity &amp; aging</span><span>03</span></div>
+            <h3>
+              <a href="/essays/jaydin-briggs.html"><em>The Wrestler</em> (2008)</a>
+            </h3>
+            <p>
+              <em>The Wrestler</em> (2008), directed by Darren Aronofsky, shows a completely
+              different side of professional wrestling compared to other athletic films.
+            </p>
+            <a class="byline" href="/reviewers/jaydin-briggs.html"
+              >By Jaydin Briggs <span aria-hidden="true">↗</span></a
+            >
+          </article>
+          <article class="review-card">
+            <a
+              class="image-link"
+              href="/essays/jose-perez.html"
+              aria-label="Read Whip It (2009), by Jose Perez"
+              ><img
+                src="/assets/whip-it-jose-wide.jpg"
+                width="673"
+                height="447"
+                alt="Bliss skates at the front of the Hurl Scouts pack in their green uniforms and helmets"
+                loading="lazy"
+              /><span class="image-arrow" aria-hidden="true">↗</span></a
+            >
+            <div class="card-meta"><span>Self-discovery</span><span>04</span></div>
+            <h3>
+              <a href="/essays/jose-perez.html"><em>Whip It</em> (2009)</a>
+            </h3>
+            <p>
+              <em>Whip It</em> is a great film by Drew Barrymore which tells the story of
+              self-discovery, gaining confidence, and having the courage to be different.
+            </p>
+            <a class="byline" href="/reviewers/jose-perez.html"
+              >By Jose Perez <span aria-hidden="true">↗</span></a
+            >
+          </article>
         </div>
+      </section>
+      <section class="quote-band" aria-label="From the essays">
+        <p class="eyebrow">FROM THE ESSAYS</p>
+        <div class="quotes">
+          <figure class="pull-quote is-active">
+            <blockquote><p>Women should have the freedom to decide what femininity means to them.</p></blockquote>
+            <figcaption>
+              <a href="/essays/estefani-vasquez.html">Estefani Vasquez on <em>Whip It</em> <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="pull-quote">
+            <blockquote><p>The true challenge was never riding the waves but coming back to shore intact.</p></blockquote>
+            <figcaption>
+              <a href="/essays/steven-cheun.html">Steven Cheun on <em>Breath</em> <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="pull-quote">
+            <blockquote><p>Athletes are people outside of their sport.</p></blockquote>
+            <figcaption>
+              <a href="/essays/jaydin-briggs.html">Jaydin Briggs on <em>The Wrestler</em> <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+          <figure class="pull-quote">
+            <blockquote><p>Try to discover what makes you happy and love who you are.</p></blockquote>
+            <figcaption>
+              <a href="/essays/jose-perez.html">Jose Perez on <em>Whip It</em> <span aria-hidden="true">↗</span></a>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="quote-dots" hidden></div>
       </section>
       <section class="critics" id="critics">
         <div class="section-heading">
           <div>
             <p class="eyebrow">THE PEOPLE BEHIND THE WORDS</p>
-            <h2>Meet our critics<span>.</span></h2>
+            <h2>Meet our critics</h2>
           </div>
           <p class="section-aside">Four lenses. One conversation.</p>
         </div>
         <div class="critics-grid">
-          <a class="critic-card" href="/reviewers/alex-morgan.html"
-            ><span class="avatar avatar-0" aria-label="Profile picture placeholder for Jose Perez"
-              >J</span
+          <a class="critic-card" href="/reviewers/estefani-vasquez.html"
+            ><span
+              class="avatar avatar-3"
+              aria-hidden="true"
+              >EV</span
             ><span
               ><span class="critic-number">CRITIC 01</span>
-              <h3>Jose Perez</h3>
+              <h3>Estefani Vasquez</h3>
               <span class="critic-link">View profile <span aria-hidden="true">↗</span></span></span
             ></a
-          ><a class="critic-card" href="/reviewers/jamie-chen.html"
-            ><span class="avatar avatar-1" aria-label="Profile picture placeholder for Steven Cheun"
+          ><a class="critic-card" href="/reviewers/steven-cheun.html"
+            ><span class="avatar avatar-1" aria-hidden="true"
               >SC</span
             ><span
               ><span class="critic-number">CRITIC 02</span>
               <h3>Steven Cheun</h3>
               <span class="critic-link">View profile <span aria-hidden="true">↗</span></span></span
             ></a
-          ><a class="critic-card" href="/reviewers/sam-rivera.html"
+          ><a class="critic-card" href="/reviewers/jaydin-briggs.html"
             ><span
               class="avatar avatar-2"
-              aria-label="Profile picture placeholder for Jaydin Briggs"
+              aria-hidden="true"
               >JB</span
             ><span
               ><span class="critic-number">CRITIC 03</span>
               <h3>Jaydin Briggs</h3>
               <span class="critic-link">View profile <span aria-hidden="true">↗</span></span></span
             ></a
-          ><a class="critic-card" href="/reviewers/taylor-brooks.html"
-            ><span
-              class="avatar avatar-3"
-              aria-label="Profile picture placeholder for Estefani Vasquez"
-              >EV</span
+          ><a class="critic-card" href="/reviewers/jose-perez.html"
+            ><span class="avatar avatar-0" aria-hidden="true"
+              >JP</span
             ><span
               ><span class="critic-number">CRITIC 04</span>
-              <h3>Estefani Vasquez</h3>
+              <h3>Jose Perez</h3>
               <span class="critic-link">View profile <span aria-hidden="true">↗</span></span></span
             ></a
           >
         </div>
       </section>
       <aside class="closing">
-        <span aria-hidden="true">✳</span>
+        <span class="star" aria-hidden="true"></span>
         <p>The credits roll.<br /><em>The conversation continues.</em></p>
         <a href="/about.html">Get to know the journal <span aria-hidden="true">↗</span></a>
       </aside>
     </main>
     <footer class="site-footer wrap">
       <div>
-        <a class="footer-brand" href="/">The Screening Room<span>.</span></a>
+        <a class="footer-brand" href="/">The Screening Room</a>
         <p>A student journal of film &amp; close attention.</p>
       </div>
       <div class="footer-links">

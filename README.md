@@ -2,7 +2,7 @@
 
 A KIN 320 sports film journal by four critics. Live at https://film-review-kin320.netlify.app/
 
-A responsive static site: semantic HTML, shared CSS, vanilla JavaScript and local SVG artwork. No dependencies, backend or build step.
+A responsive static site: semantic HTML, shared CSS, vanilla JavaScript and local images. No dependencies, backend or build step.
 
 ## For group members
 
@@ -19,11 +19,12 @@ From the repository root, run `python3 -m http.server 8000` and open `http://loc
 ## Site files
 
 - `index.html`: homepage, critic directory and latest reviews.
-- `reviewers/`: four profile pages. Replace the placeholder names, initials and bios.
-- `essays/`: four essay pages. Replace all placeholder text, including the References.
+- `reviewers/`: one profile page per critic, named after them (for example `reviewers/steven-cheun.html`).
+- `essays/`: one essay page per critic, with the same file name as their profile.
 - `assets/styles.css`: palette, typography, layouts and print styles. Essay text is Georgia, double spaced.
-- `assets/main.js`: mobile navigation, dark mode, reading progress bar and copyright year.
-- `assets/*.svg`: placeholder art. Replace it with credited film images and update the alt text.
+- `assets/main.js`: mobile navigation, dark mode, reading progress bar, copyright year, the rotating quotes and the hero's now-showing reel.
+- `assets/*.jpg`: film stills for the cards and essays, plus the theater photo behind the homepage hero. Credits are on the About page; add one there for any new image.
+- `assets/still-*.svg` and `assets/cinema.svg`: the original illustrations, no longer used but kept as a fallback.
 
 When you change an essay's title or author, update it in four places: the essay page, the homepage card, the critic's profile, and the previous/next links on the other essay pages.
 
@@ -33,6 +34,7 @@ When you change an essay's title or author, update it in four places: the essay 
 - **Previous/next links:** the four essays link to each other in a loop.
 - **Reading progress bar:** added automatically to any page with an `.essay` element.
 - **404 page:** `404.html` is served by Netlify for unknown addresses.
+- **Cache versions:** pages load `styles.css?v=N` and `main.js?v=N`. After editing either file, raise the number on every page so browsers fetch the new copy.
 
 ## Deploy
 
